@@ -70,54 +70,98 @@
         </div>
       </div>
 
-      <!-- Trust Strip -->
+      <!-- Animated Trust Strip -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-16 pt-8 border-t border-white/15">
         <div>
-          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">10+ Years</div>
+          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">
+            <span class="count-up" data-target="10" data-suffix="+ Years">0</span>
+          </div>
           <div class="text-xs sm:text-sm text-white/75 mt-1">Training Experience</div>
         </div>
         <div>
-          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">3 Campuses</div>
+          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">
+            <span class="count-up" data-target="3" data-suffix=" Campuses">0</span>
+          </div>
           <div class="text-xs sm:text-sm text-white/75 mt-1">Coastal Karnataka</div>
         </div>
         <div>
-          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">25+ Years</div>
+          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">
+            <span class="count-up" data-target="25" data-suffix="+ Years">0</span>
+          </div>
           <div class="text-xs sm:text-sm text-white/75 mt-1">Faculty Expertise</div>
         </div>
         <div>
-          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">ISO 9001</div>
-          <div class="text-xs sm:text-sm text-white/75 mt-1">2015 Certified</div>
+          <div class="font-heading text-2xl sm:text-3xl font-extrabold text-[#f3dfb0]">
+            <span class="count-up" data-target="22" data-suffix=" Courses">0</span>
+          </div>
+          <div class="text-xs sm:text-sm text-white/75 mt-1">ISO 9001:2015 Certified</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Featured Courses -->
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+  <!-- Featured Courses Horizontal Slider -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20 reveal">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
       <div>
         <span class="text-xs font-semibold uppercase tracking-widest text-[#4a5d23]">Programs</span>
         <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-[#1f2421] mt-1">
-          Popular Technical &amp; Vocational Courses
+          Explore Our 22 Career Programs
         </h2>
+        <p class="text-sm text-[#525b55] mt-1">Swipe or use the arrows to browse all courses without leaving the homepage.</p>
       </div>
-      <a href="courses.html" class="text-sm font-semibold text-[#4a5d23] hover:text-[#2c3618]">
-        View all 22 courses &rarr;
-      </a>
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2">
+          <button id="courses-prev" type="button" aria-label="Previous courses"
+                  class="w-10 h-10 rounded-full border border-stone-300 bg-white hover:border-[#4a5d23] hover:text-[#4a5d23] flex items-center justify-center transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button id="courses-next" type="button" aria-label="Next courses"
+                  class="w-10 h-10 rounded-full border border-stone-300 bg-white hover:border-[#4a5d23] hover:text-[#4a5d23] flex items-center justify-center transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+        <a href="courses.html" class="text-sm font-semibold text-[#4a5d23] hover:text-[#2c3618] whitespace-nowrap ml-2">
+          View all &rarr;
+        </a>
+      </div>
     </div>
-    <div id="featured-courses" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div id="featured-courses" class="carousel-track gap-5 pb-4"></div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="bg-[#f2f1ec] border-y border-stone-200/80 py-16 sm:py-20">
+  <!-- Google-Style Student Reviews Slider -->
+  <section class="bg-[#f2f1ec] border-y border-stone-200/80 py-16 sm:py-20 reveal">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="mb-10">
-        <span class="text-xs font-semibold uppercase tracking-widest text-[#4a5d23]">Student Feedback</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-[#1f2421] mt-1">
-          What Our Students Say
-        </h2>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#4a5d23]">Student Feedback</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-[#1f2421] mt-1">
+            What Our Students Say
+          </h2>
+          <p class="text-sm text-[#525b55] mt-1">Verified student experiences (Google Business reviews feed can be linked once available).</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="reviews-prev" type="button" aria-label="Previous reviews"
+                  class="w-10 h-10 rounded-full border border-stone-300 bg-white hover:border-[#4a5d23] hover:text-[#4a5d23] flex items-center justify-center transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button id="reviews-next" type="button" aria-label="Next reviews"
+                  class="w-10 h-10 rounded-full border border-stone-300 bg-white hover:border-[#4a5d23] hover:text-[#4a5d23] flex items-center justify-center transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
       </div>
-      <div id="testimonials-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+      <div id="testimonials-grid" class="carousel-track gap-5 pb-4"></div>
     </div>
   </section>
 

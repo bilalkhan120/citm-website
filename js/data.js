@@ -163,14 +163,8 @@ const SITE_DATA = {
       summary: "1st to 10th Standard (State & CBSE) coaching at Pumpwell, Moodubidri & Santhekatte. Mon–Sat, 4:00 PM – 6:30 PM."
     }
   ],
-  placements: [
-    { name: "Kool Zone", sector: "HVAC & Refrigeration" },
-    { name: "EM Bengaluru", sector: "Engineering & Technical" },
-    { name: "Evolv Motors (Toyota)", sector: "Automotive" },
-    { name: "Kanchana Automotive", sector: "Automotive" },
-    { name: "Advaith Motors (JCB)", sector: "Heavy Machinery & Auto" },
-    { name: "Matrix Honda", sector: "Automotive" }
-  ],
+  // Left empty until verified recruiter logos/partners are added
+  placements: [],
   testimonials: [
     {
       name: "Shah Rukh",
@@ -193,28 +187,6 @@ const SITE_DATA = {
       quote: "Coastal Institute of Technology is an amazing place for practical training. The hands-on lab experience directly helps you excel at work."
     }
   ],
-  // Add real YouTube Video IDs here (the part after "v=" in a YouTube link)
-  videos: [
-    {
-      id: "vid-1",
-      title: "CITM Campus Tour & Practical Labs",
-      category: "Campus",
-      youtubeId: "", // e.g., "dQw4w9WgXcQ"
-      description: "Walk through our Electronics, Automation, and HVAC training spaces."
-    },
-    {
-      id: "vid-2",
-      title: "Hands-On PLC & Industrial Automation Workshop",
-      category: "Workshops",
-      youtubeId: "",
-      description: "Students wiring and testing live PLC, VFD, and sensor panels."
-    },
-    {
-      id: "vid-3",
-      title: "Student Success Story & Placement Review",
-      category: "Student Stories",
-      youtubeId: "",
-      description: "Hear how practical lab training helped graduates land industry roles."
-    }
-  ]
+  // Ready for real YouTube Video IDs later
+  videos: []
 };

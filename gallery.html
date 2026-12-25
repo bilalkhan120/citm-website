@@ -46,65 +46,25 @@
   <section class="hero-gradient text-white py-14">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <span class="text-xs font-semibold uppercase tracking-widest text-[#f3dfb0]">Campus Life</span>
-      <h1 class="font-heading text-3xl sm:text-4xl font-extrabold mt-2">Labs, Workshops &amp; Videos</h1>
+      <h1 class="font-heading text-3xl sm:text-4xl font-extrabold mt-2">Gallery &amp; Videos</h1>
       <p class="text-white/80 mt-2 max-w-2xl text-sm sm:text-base">
-        A glimpse inside our hands-on training spaces. Watch workshop highlights or browse our lab photos below.
+        Photos and videos from our hands-on labs, workshops, and student sessions.
       </p>
     </div>
   </section>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-14 space-y-14">
-
-    <!-- Video Gallery Section (Powered by js/data.js) -->
-    <section id="videos-section">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-        <div>
-          <span class="text-xs font-semibold uppercase tracking-widest text-[#c89b3c]">Watch CITM</span>
-          <h2 class="font-heading text-2xl font-bold text-[#1f2421] mt-1">Videos &amp; Campus Tours</h2>
-          <p class="text-sm text-[#525b55] mt-1">Paste YouTube video IDs in <code class="bg-stone-200/70 px-1.5 py-0.5 rounded text-xs">js/data.js</code> to publish new videos anytime.</p>
-        </div>
-
-        <!-- Video Category Filter Buttons -->
-        <div id="video-filters" class="flex flex-wrap gap-2">
-          <button data-filter="All" class="video-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-[#4a5d23] text-white transition">All</button>
-          <button data-filter="Campus" class="video-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-stone-200/80 text-[#525b55] hover:bg-stone-300/70 transition">Campus</button>
-          <button data-filter="Workshops" class="video-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-stone-200/80 text-[#525b55] hover:bg-stone-300/70 transition">Workshops</button>
-          <button data-filter="Student Stories" class="video-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-stone-200/80 text-[#525b55] hover:bg-stone-300/70 transition">Student Stories</button>
-        </div>
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-20">
+    <div class="bg-white border border-dashed border-stone-300 rounded-2xl p-10 sm:p-14 text-center max-w-2xl mx-auto">
+      <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-[#4a5d23]/10 text-[#4a5d23] flex items-center justify-center">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+        </svg>
       </div>
-
-      <div id="videos-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    </section>
-
-    <hr class="border-stone-200" />
-
-    <!-- Photo Galleries -->
-    <section>
-      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Electronics Lab</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 1</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 2</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 3</div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Automation &amp; HVAC Workshop</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 1</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 2</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 3</div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Automobile &amp; Tailoring Studios</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Automobile Workshop Photo</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Tailoring Studio Photo 1</div>
-        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Tailoring Studio Photo 2</div>
-      </div>
-    </section>
+      <h2 class="font-heading text-xl sm:text-2xl font-bold text-[#2c3618]">Media Gallery Coming Soon</h2>
+      <p class="text-sm text-[#525b55] mt-2 leading-relaxed">
+        We are preparing authentic campus photos, lab tours, and workshop videos from our Mangalore, Moodubidri, and Udupi branches.
+      </p>
+    </div>
   </main>
 
   <footer class="bg-[#2c3618] text-white/80 py-12 mt-12">
@@ -122,88 +82,5 @@
 
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
-  <script>
-    (function () {
-      const grid = document.getElementById("videos-grid");
-      const filterBtns = document.querySelectorAll(".video-filter-btn");
-      const videos = (typeof SITE_DATA !== "undefined" && Array.isArray(SITE_DATA.videos)) ? SITE_DATA.videos : [];
-
-      function renderVideos(category) {
-        if (!grid) return;
-        const filtered = category === "All" ? videos : videos.filter(v => v.category === category);
-
-        if (filtered.length === 0) {
-          grid.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-[#525b55] bg-[#f2f1ec] rounded-2xl border border-dashed border-stone-300">No videos added in this category yet.</div>`;
-          return;
-        }
-
-        grid.innerHTML = filtered.map(v => {
-          const hasId = v.youtubeId && v.youtubeId.trim() !== "";
-          const thumbUrl = hasId ? `https://img.youtube.com/vi/${v.youtubeId.trim()}/hqdefault.jpg` : "";
-
-          return `
-            <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden flex flex-col">
-              <div class="relative aspect-video bg-[#2c3618] flex items-center justify-center overflow-hidden" data-yt-id="${hasId ? v.youtubeId.trim() : ""}">
-                ${hasId ? `
-                  <img src="${thumbUrl}" alt="${v.title}" class="w-full h-full object-cover opacity-90" loading="lazy" />
-                  <button type="button" class="play-video-btn absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/45 transition group" aria-label="Play ${v.title}">
-                    <span class="w-14 h-14 rounded-full bg-[#4a5d23] group-hover:bg-[#2c3618] border-2 border-white flex items-center justify-center text-white shadow-lg transition">
-                      <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                    </span>
-                  </button>
-                ` : `
-                  <div class="text-center px-6">
-                    <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-white/10 border border-white/25 flex items-center justify-center text-[#f3dfb0]">
-                      <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                    </div>
-                    <p class="text-xs text-white/85 font-medium">YouTube Video Placeholder</p>
-                    <p class="text-[11px] text-white/60 mt-0.5">Add YouTube ID in js/data.js</p>
-                  </div>
-                `}
-              </div>
-              <div class="p-4 flex flex-col flex-1">
-                <span class="self-start text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#4a5d23]/10 text-[#2c3618]">
-                  ${v.category}
-                </span>
-                <h3 class="font-heading font-bold text-[#1f2421] mt-2 text-base">${v.title}</h3>
-                <p class="text-xs text-[#525b55] mt-1">${v.description}</p>
-              </div>
-            </article>
-          `;
-        }).join("");
-
-        // Click-to-play lazy iframe loader
-        grid.querySelectorAll(".play-video-btn").forEach(btn => {
-          btn.addEventListener("click", () => {
-            const container = btn.closest("[data-yt-id]");
-            const ytId = container ? container.getAttribute("data-yt-id") : "";
-            if (!ytId) return;
-            container.innerHTML = `
-              <iframe
-                src="https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0"
-                class="w-full h-full border-0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
-            `;
-          });
-        });
-      }
-
-      filterBtns.forEach(btn => {
-        btn.addEventListener("click", () => {
-          filterBtns.forEach(b => {
-            b.classList.remove("bg-[#4a5d23]", "text-white");
-            b.classList.add("bg-stone-200/80", "text-[#525b55]");
-          });
-          btn.classList.add("bg-[#4a5d23]", "text-white");
-          btn.classList.remove("bg-stone-200/80", "text-[#525b55]");
-          renderVideos(btn.getAttribute("data-filter"));
-        });
-      });
-
-      renderVideos("All");
-    })();
-  </script>
 </body>
 </html>

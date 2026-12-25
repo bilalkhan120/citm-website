@@ -192,5 +192,29 @@ const SITE_DATA = {
       role: "Diploma Student",
       quote: "Coastal Institute of Technology is an amazing place for practical training. The hands-on lab experience directly helps you excel at work."
     }
+  ],
+  // Add real YouTube Video IDs here (the part after "v=" in a YouTube link)
+  videos: [
+    {
+      id: "vid-1",
+      title: "CITM Campus Tour & Practical Labs",
+      category: "Campus",
+      youtubeId: "", // e.g., "dQw4w9WgXcQ"
+      description: "Walk through our Electronics, Automation, and HVAC training spaces."
+    },
+    {
+      id: "vid-2",
+      title: "Hands-On PLC & Industrial Automation Workshop",
+      category: "Workshops",
+      youtubeId: "",
+      description: "Students wiring and testing live PLC, VFD, and sensor panels."
+    },
+    {
+      id: "vid-3",
+      title: "Student Success Story & Placement Review",
+      category: "Student Stories",
+      youtubeId: "",
+      description: "Hear how practical lab training helped graduates land industry roles."
+    }
   ]
 };

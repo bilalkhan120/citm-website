@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | CITM</title>
+  <meta name="description" content="Explore CITM electronics labs, workshops, equipment, and practical student training sessions." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-[#faf9f6]/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-heading font-extrabold text-xl tracking-tight text-[#2c3618]">
+        CITM<span class="text-[#c89b3c]">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-[#525b55]">
+        <a href="index.html" class="hover:text-[#2c3618] transition">Home</a>
+        <a href="courses.html" class="hover:text-[#2c3618] transition">Courses</a>
+        <a href="placements.html" class="hover:text-[#2c3618] transition">Placements</a>
+        <a href="gallery.html" class="text-[#2c3618] font-semibold">Gallery</a>
+        <a href="contact.html" class="hover:text-[#2c3618] transition">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="contact.html" class="px-4 py-2 rounded-xl bg-[#4a5d23] hover:bg-[#2c3618] text-white text-sm font-semibold transition">
+          Enquire Now
+        </a>
+      </div>
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-[#2c3618] hover:bg-stone-200/60">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-stone-200 bg-[#faf9f6] px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="index.html" class="block text-[#525b55]">Home</a>
+      <a href="courses.html" class="block text-[#525b55]">Courses</a>
+      <a href="placements.html" class="block text-[#525b55]">Placements</a>
+      <a href="gallery.html" class="block text-[#2c3618] font-semibold">Gallery</a>
+      <a href="contact.html" class="block text-[#525b55]">Contact</a>
+    </div>
+  </header>
+
+  <section class="hero-gradient text-white py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <span class="text-xs font-semibold uppercase tracking-widest text-[#f3dfb0]">Campus Life</span>
+      <h1 class="font-heading text-3xl sm:text-4xl font-extrabold mt-2">Labs &amp; Workshops Gallery</h1>
+      <p class="text-white/80 mt-2 max-w-2xl text-sm sm:text-base">
+        A glimpse inside our hands-on training spaces. Drop real compressed WebP photos into <code class="bg-white/15 px-1.5 py-0.5 rounded">assets/images/</code> when ready.
+      </p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-14 space-y-12">
+    <section>
+      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Electronics Lab</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 1</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 2</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Electronics Lab Photo 3</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Automation &amp; HVAC Workshop</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 1</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 2</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Workshop Photo 3</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="font-heading text-xl font-bold text-[#1f2421] mb-4">Automobile &amp; Tailoring Studios</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Automobile Workshop Photo</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Tailoring Studio Photo 1</div>
+        <div class="aspect-video rounded-2xl bg-[#f2f1ec] border border-dashed border-stone-300 flex items-center justify-center text-sm text-[#525b55]">Add Tailoring Studio Photo 2</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#2c3618] text-white/80 py-12 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between gap-6 text-sm">
+      <div>
+        <div class="font-heading font-extrabold text-lg text-white mb-1">CITM</div>
+        <p class="text-white/70 max-w-sm">Coastal Institute of Technology &amp; Management &mdash; Mangalore, Moodubidri &amp; Udupi.</p>
+      </div>
+      <div class="space-y-1">
+        <div>Email: <a href="mailto:coastalinstitute@gmail.com" class="text-[#f3dfb0] hover:underline">coastalinstitute@gmail.com</a></div>
+        <div>Phone: <a href="tel:+918105819025" class="text-[#f3dfb0] hover:underline">+91 81058 19025</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  --olive-dark: #2c3618;
+  --olive-main: #4a5d23;
+  --olive-light: #6b8036;
+  --surface: #faf9f6;
+  --surface-alt: #f2f1ec;
+  --ink: #1f2421;
+  --ink-muted: #525b55;
+  --gold: #c89b3c;
+  --gold-hover: #b3882e;
+  --whatsapp: #25d366;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--surface);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, var(--olive-dark) 0%, var(--olive-main) 65%, #3d4d1d 100%);
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -10px rgba(44, 54, 24, 0.14);
+  border-color: rgba(74, 93, 35, 0.35);
+}
+
+.whatsapp-float {
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.06);
+}
